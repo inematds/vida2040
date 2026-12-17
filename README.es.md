@@ -16,10 +16,10 @@ hacer con un adulto. Basta con imprimir, conversar y ponerse manos a la obra, au
 
 ## Las tres rutas
 
-| Ruta | Hojas | Para qué sirven |
+| Ruta | Hojas (en portugués) | Para qué sirven |
 |---|---|---|
 | 👨‍👩‍👧 Padres y cuidadores | [Plan Familiar 2040](kit/pais/01-plano-da-familia-2040.md) · [Revisión cada 18 meses](kit/pais/02-revisao-18-meses.md) · [Acuerdos para cuidar lo humano](kit/pais/03-combinados-do-humano.md) · [La conversación sobre 2040](kit/pais/04-conversa-com-o-filho.md) | Poner en práctica tres acciones en casa: crear antes de recibir una calificación, revisar cada 18 meses y proteger lo humano de forma deliberada |
-| 🧑‍🏫 Docentes | [Proyecto de 6 semanas](kit/professores/01-projeto-de-6-semanas.md) · [Un portafolio en lugar del examen](kit/professores/02-portfolio-no-lugar-da-prova.md) · [Rúbrica de habilidades humanas](kit/professores/03-rubrica-habilidades-humanas.md) · [IA en el aula: el acuerdo](kit/professores/04-ia-na-sala.md) | Trabajar en grupo sobre un problema real y entregar un resultado. El docente decide cómo se usa la IA |
+| 🧑‍🏫 Docentes | [Proyecto de 6 semanas](kit/professores/01-projeto-de-6-semanas.md) · [Un portafolio en lugar del examen (o junto a él)](kit/professores/02-portfolio-no-lugar-da-prova.md) · [Rúbrica de habilidades humanas](kit/professores/03-rubrica-habilidades-humanas.md) · [IA en el aula: el acuerdo](kit/professores/04-ia-na-sala.md) | Trabajar en grupo sobre un problema real y entregar un resultado. El docente decide cómo se usa la IA |
 | 🧒 Niños (con un adulto) | [Misiones por edad](kit/criancas/01-missoes-por-idade.md) · [Mi portafolio](kit/criancas/02-meu-portfolio.md) · [Tarjetas de los superpoderes humanos](kit/criancas/03-cartoes-superpoderes-humanos.md) | Crear cosas reales entre los 4 y los 15 años y guardar evidencia de lo que hicieron |
 
 ## Las tres acciones (el corazón del kit)

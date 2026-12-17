@@ -16,10 +16,10 @@ to do with an adult. You can get started with three simple steps. Print the shee
 
 ## The three tracks
 
-| Track | Sheets | What they’re for |
+| Track | Sheets (in Portuguese) | What they’re for |
 |---|---|---|
 | 👨‍👩‍👧 Parents and caregivers | [2040 Family Plan](kit/pais/01-plano-da-familia-2040.md) · [Review every 18 months](kit/pais/02-revisao-18-meses.md) · [Agreements to protect what makes us human](kit/pais/03-combinados-do-humano.md) · [The conversation about 2040](kit/pais/04-conversa-com-o-filho.md) | Three habits for home life. Build before getting a grade, review every 18 months, and make a point of protecting what makes us human |
-| 🧑‍🏫 Teachers | [Six-Week Project](kit/professores/01-projeto-de-6-semanas.md) · [A portfolio in place of a test](kit/professores/02-portfolio-no-lugar-da-prova.md) · [Human skills rubric](kit/professores/03-rubrica-habilidades-humanas.md) · [Classroom agreement on AI](kit/professores/04-ia-na-sala.md) | One real problem, one group, and one deliverable, with the teacher overseeing how AI is used |
+| 🧑‍🏫 Teachers | [Six-Week Project](kit/professores/01-projeto-de-6-semanas.md) · [A portfolio in place of (or alongside) a test](kit/professores/02-portfolio-no-lugar-da-prova.md) · [Human skills rubric](kit/professores/03-rubrica-habilidades-humanas.md) · [Classroom agreement on AI](kit/professores/04-ia-na-sala.md) | One real problem, one group, and one deliverable, with the teacher overseeing how AI is used |
 | 🧒 Children (with an adult) | [Missions by age](kit/criancas/01-missoes-por-idade.md) · [My Portfolio](kit/criancas/02-meu-portfolio.md) · [Human superpower cards](kit/criancas/03-cartoes-superpoderes-humanos.md) | Make real things from ages 4 to 15 and keep a record of what you made |
 
 ## The three habits (the heart of the kit)
