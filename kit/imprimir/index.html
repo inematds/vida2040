@@ -9,9 +9,9 @@ table{border-collapse:collapse;width:100%;margin:8px 0;font-size:13px} td,th{bor
 th{background:#f5e6c8} .nota{background:#faf4e6;border-left:4px solid #E2A23B;padding:8px 12px;font-size:14px}
 .cx{font-size:18px} .caixa{border:2px dashed #999;height:180px;margin:8px 0} .trilha{font-size:12px;color:#854d0e;text-transform:uppercase;letter-spacing:.08em}
 .folha{padding-top:12px} .capa h1{font-size:34px} a{color:#854d0e}
-.cartoes .bl+.bl{border:2px dashed #777;border-radius:10px;padding:6px 14px;margin:12px 0} .cartoes .bl+.bl::before{content:"✂ recorte na linha tracejada · faça com um adulto";font-size:11px;color:#666}
-.cartoes .bl,tr,li,.nota,.caixa{break-inside:avoid;page-break-inside:avoid} h1,h2,h3{break-after:avoid;page-break-after:avoid}
-@media print{body{font-size:13px;line-height:1.3} td,th{padding:4px;height:auto} h1{margin:6px 0} .folha{page-break-before:always} .naoimprime{display:none} body{padding:0}}
+.cartoes .bl+.bl:has(h3){border:2px dashed #777;border-radius:10px;padding:6px 14px;margin:12px 0} .cartoes .bl+.bl:has(h3)::before{content:"✂ recorte na linha tracejada · faça com um adulto";font-size:11px;color:#666}
+.cartoes .bl,tr,li,ul,.nota,.caixa{break-inside:avoid;page-break-inside:avoid} h1,h2,h3{break-after:avoid;page-break-after:avoid}
+@media print{body{font-size:13px;line-height:1.3} td,th{padding:4px;height:20px} .sec{break-inside:avoid;page-break-inside:avoid} h1{margin:6px 0} .folha{page-break-before:always} .naoimprime{display:none} body{padding:0}}
 </style></head><body>
 <section class="capa"><h1>Kit Vida 2040</h1>
 <p>Folhas para pais, professores e crianças se prepararem para o mundo de 2040, quando quem nasceu em 2026 terá 14 anos.</p>
@@ -21,9 +21,9 @@ th{background:#f5e6c8} .nota{background:#faf4e6;border-left:4px solid #E2A23B;pa
 <p class="nota">Para pais, mães e responsáveis. Uma folha, uma conversa, 30 minutos. Imprima e cole na geladeira.</p>
 <p>Uma criança que nasceu em 2026 faz 14 anos em 2040. É exatamente uma infância.</p>
 <p>O que a família faz hoje é a infância que vai formar esse adolescente.</p>
-<h2>1. Quem está nesta casa</h2>
+</div><div class="sec"><h2>1. Quem está nesta casa</h2>
 <table><tr><th>Nome</th><th>Idade hoje</th><th>Idade em 2040</th><th>O que mais gosta de fazer</th></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr></table>
-<h2>2. Os três movimentos da nossa família</h2>
+</div><div class="sec"><h2>2. Os três movimentos da nossa família</h2>
 <p>Marque o que vocês já fazem e escreva o primeiro passo do que falta.</p>
 <p><strong>Movimento 1 — Construir antes de ter nota</strong></p>
 <ul>
@@ -45,7 +45,7 @@ th{background:#f5e6c8} .nota{background:#faf4e6;border-left:4px solid #E2A23B;pa
 <li><span class="cx">☐</span> Uma vez por trimestre, uma sala cheia de gente de verdade (família, vizinhos, um grupo, um time).</li>
 </ul>
 <p>Primeiro passo: ______________________________________________</p>
-<h2>3. As habilidades que vamos treinar em casa</h2>
+</div><div class="sec"><h2>3. As habilidades que vamos treinar em casa</h2>
 <p>A IA faz cada vez mais a decoreba, a conta e o rascunho. O que sobra para a pessoa é julgamento, gosto e relacionamento.</p>
 <p>Escolha duas para este semestre:</p>
 <ul>
@@ -56,30 +56,30 @@ th{background:#f5e6c8} .nota{background:#faf4e6;border-left:4px solid #E2A23B;pa
 <li><span class="cx">☐</span> Terminar o que começou (entregar algo real)</li>
 <li><span class="cx">☐</span> Curiosidade: fazer boas perguntas</li>
 </ul>
-<h2>4. Uma frase da família</h2>
+</div><div class="sec"><h2>4. Uma frase da família</h2>
 <p>Complete juntos: &quot;Em 2040, a gente quer que ______________________________________________.&quot;</p>
 </div><div class="bl">
 <p>Kit Vida 2040 · grátis no INEMA.CLUB · <a href="https://inematds.github.io/vida2040/guia/">https://inematds.github.io/vida2040/guia/</a></p></div></section><section class="folha" id="pais-02-revisao-18-meses"><div class="trilha">Pais e responsáveis</div><div class="bl"><h1>Revisão a cada 18 meses</h1>
 <p class="nota">Para cada adulto da casa (e para o adolescente, a partir dos 12). Marque na agenda como o dentista. 18 meses não é um dado científico: é a nossa regra prática. As ferramentas mudam rápido, e quem se machuca nessas viradas raramente é quem não consegue aprender. É quem parou de olhar.</p>
 <p>Data desta revisão: ____/____/______   Próxima (daqui a 18 meses): ____/____/______</p>
-<h2>1. O que mudou</h2>
+</div><div class="sec"><h2>1. O que mudou</h2>
 <ul>
 <li>No meu trabalho, o que a IA ou uma ferramenta nova já faz e antes era eu? ______________________</li>
 <li>O que a minha área pede hoje que não pedia há 18 meses? ______________________</li>
 <li>Alguém da minha área passou a trabalhar de um jeito novo? Qual? ______________________</li>
 </ul>
-<h2>2. O que eu aprendo agora (escolha UMA coisa, para 6 semanas)</h2>
+</div><div class="sec"><h2>2. O que eu aprendo agora (escolha UMA coisa, para 6 semanas)</h2>
 <ul>
 <li>O quê: ______________________</li>
 <li>Onde (curso grátis, tutorial, alguém que sabe): ______________________</li>
 <li>O que eu vou ENTREGAR no fim das 6 semanas para provar que aprendi: ______________________</li>
 </ul>
-<h2>3. O que eu largo</h2>
+</div><div class="sec"><h2>3. O que eu largo</h2>
 <ul>
 <li>Uma tarefa que vou deixar a ferramenta fazer: ______________________</li>
 <li>Um hábito que não serve mais: ______________________</li>
 </ul>
-<h2>4. Minha renda (opcional, para quem trabalha)</h2>
+</div><div class="sec"><h2>4. Minha renda (opcional, para quem trabalha)</h2>
 <p>A aposentadoria &quot;de um degrau só&quot; (trabalhar 40 anos e parar de vez) está ficando mais difícil: a OCDE mostra a idade de aposentadoria subindo</p>
 <p>na maioria dos países, e o IBGE projeta que o Brasil para de crescer em 2041 e envelhece depois disso.</p>
 <ul>
@@ -87,7 +87,7 @@ th{background:#f5e6c8} .nota{background:#faf4e6;border-left:4px solid #E2A23B;pa
 <li>Uma habilidade minha que outra pessoa pagaria para usar: ______________________</li>
 <li>Uma parte do meu trabalho que eu poderia automatizar: ______________________</li>
 </ul>
-<h2>5. Para a criança (os pais preenchem com ela)</h2>
+</div><div class="sec"><h2>5. Para a criança (os pais preenchem com ela)</h2>
 <ul>
 <li>O que ela construiu nos últimos 18 meses (portfólio): ______________________</li>
 <li>O que ela quer aprender agora: ______________________</li>
@@ -96,12 +96,12 @@ th{background:#f5e6c8} .nota{background:#faf4e6;border-left:4px solid #E2A23B;pa
 </div><div class="bl">
 <p>Kit Vida 2040 · grátis no INEMA.CLUB · <a href="https://inematds.github.io/vida2040/guia/">https://inematds.github.io/vida2040/guia/</a></p></div></section><section class="folha" id="pais-03-combinados-do-humano"><div class="trilha">Pais e responsáveis</div><div class="bl"><h1>Combinados do Humano</h1>
 <p class="nota">Para a família inteira assinar. As habilidades que mais valem em 2040 melhoram perto de gente, não de tela. Elas não se constroem sozinhas: precisam de horário marcado.</p>
-<h2>Nossos combinados</h2>
+</div><div class="sec"><h2>Nossos combinados</h2>
 <table><tr><th>Combinado</th><th>Quando</th><th>Quem cuida</th></tr><tr><td>Jantar sem tela (celular longe da mesa)</td><td>___ vezes por semana</td><td></td></tr><tr><td>Livro de papel antes de dormir</td><td>todo dia / ___ dias</td><td></td></tr><tr><td>Um passeio fora de casa, sem objetivo</td><td>1 vez por semana</td><td></td></tr><tr><td>Uma sala cheia de gente de verdade (festa, grupo, time, igreja, clube)</td><td>1 vez por trimestre</td><td></td></tr><tr><td>Fazer algo com as mãos (cozinhar, consertar, plantar, desenhar)</td><td>1 vez por semana</td><td></td></tr><tr><td>Uma conversa difícil sem brigar (cada um fala, o outro repete o que ouviu)</td><td>quando precisar</td><td></td></tr></table>
-<h2>Na escola</h2>
+</div><div class="sec"><h2>Na escola</h2>
 <p>A Lei 15.100/2025 restringe o uso do celular pelos alunos na educação básica, inclusive no recreio (com exceções para uso pedagógico,</p>
 <p>acessibilidade e saúde). Em casa, a gente combina o nosso.</p>
-<h2>Na IA</h2>
+</div><div class="sec"><h2>Na IA</h2>
 <ul>
 <li><span class="cx">☐</span> Criança usa IA junto com um adulto, e quem opera a ferramenta é o adulto.</li>
 <li><span class="cx">☐</span> A gente pergunta sempre: &quot;isso é verdade? como a gente confere?&quot;</li>
@@ -112,9 +112,9 @@ th{background:#f5e6c8} .nota{background:#faf4e6;border-left:4px solid #E2A23B;pa
 </div><div class="bl">
 <p>Kit Vida 2040 · grátis no INEMA.CLUB · <a href="https://inematds.github.io/vida2040/guia/">https://inematds.github.io/vida2040/guia/</a></p></div></section><section class="folha" id="pais-04-conversa-com-o-filho"><div class="trilha">Pais e responsáveis</div><div class="bl"><h1>A conversa sobre 2040 (sem medo)</h1>
 <p class="nota">Um roteiro de 15 minutos para conversar com o filho ou a filha. A ideia não é assustar: criança criada com medo do futuro perde para a criança criada animada com ele.</p>
-<h2>Antes de começar</h2>
+</div><div class="sec"><h2>Antes de começar</h2>
 <p>Escolha um momento sem tela (no carro, no jantar, numa caminhada). Fale pouco, pergunte muito.</p>
-<h2>As perguntas (escolha 4 ou 5, conforme a idade)</h2>
+</div><div class="sec"><h2>As perguntas (escolha 4 ou 5, conforme a idade)</h2>
 <p><strong>Para todas as idades</strong></p>
 <ul>
 <li>Se você pudesse construir qualquer coisa que ajudasse alguém, o que seria?</li>
@@ -133,12 +133,12 @@ th{background:#f5e6c8} .nota{background:#faf4e6;border-left:4px solid #E2A23B;pa
 <li>O que a IA nunca vai fazer por você?</li>
 <li>Se você tivesse 6 semanas para aprender uma coisa nova e mostrar o resultado, o que escolheria?</li>
 </ul>
-<h2>O que fazer com as respostas</h2>
+</div><div class="sec"><h2>O que fazer com as respostas</h2>
 <ul>
 <li>Escreva a resposta da pergunta 1 ou 6 numa folha &quot;Missão&quot; (pasta Crianças) e faça junto no próximo fim de semana.</li>
 <li>Guarde a folha no portfólio. Daqui a 18 meses, refaça a conversa e compare.</li>
 </ul>
-<h2>Frases que ajudam</h2>
+</div><div class="sec"><h2>Frases que ajudam</h2>
 <ul>
 <li>&quot;Ninguém sabe exatamente como vai ser. Mas quem aprende a construir coisas se vira em qualquer cenário.&quot;</li>
 <li>&quot;A IA é uma ferramenta, como a calculadora. Quem decide o que fazer com ela é você.&quot;</li>
@@ -147,27 +147,27 @@ th{background:#f5e6c8} .nota{background:#faf4e6;border-left:4px solid #E2A23B;pa
 </div><div class="bl">
 <p>Kit Vida 2040 · grátis no INEMA.CLUB · <a href="https://inematds.github.io/vida2040/guia/">https://inematds.github.io/vida2040/guia/</a></p></div></section><section class="folha" id="professores-01-projeto-de-6-semanas"><div class="trilha">Professores</div><div class="bl"><h1>Projeto de 6 Semanas</h1>
 <p class="nota">Para professores (fundamental II e médio; adaptável ao fundamental I). Um problema real, um grupo, uma entrega. Em vez de &quot;estudar para a prova&quot;, a turma constrói algo que resolve um problema de verdade e guarda a prova no portfólio. A IA entra como ferramenta, com o professor no comando (o que o MEC e o CNE chamam de regência humana).</p>
-<h2>Antes de começar</h2>
+</div><div class="sec"><h2>Antes de começar</h2>
 <ul>
 <li>Problema real e perto: da escola, do bairro ou da cidade (ex.: lixo no pátio, fila da cantina, água da chuva, horta, acessibilidade).</li>
 <li>Grupos de 3 a 4, com papéis que giram a cada semana: <strong>coordena · pesquisa · constrói · registra</strong>.</li>
 <li>Se possível, uma parceria com outra turma (outra escola, outra cidade, outro país, por videochamada): é onde se treina conversar com quem pensa diferente.</li>
 </ul>
-<h2>As 6 semanas</h2>
+</div><div class="sec"><h2>As 6 semanas</h2>
 <table><tr><th>Semana</th><th>O que a turma faz</th><th>Onde a IA ajuda (com o professor)</th><th>Entrega da semana</th></tr><tr><td>1 · Entender</td><td>Visita, entrevista, foto do problema; escreve &quot;quem sofre com isso e como&quot;</td><td>Organizar as anotações em tópicos; sugerir perguntas para a entrevista</td><td>Folha do problema</td></tr><tr><td>2 · Pesquisar</td><td>Busca o que já existe; separa fonte boa de fonte ruim</td><td>Explicar um termo difícil; a turma CONFERE em 2 fontes</td><td>3 fontes conferidas</td></tr><tr><td>3 · Ideias</td><td>Gera 10 ideias, escolhe 1 com critérios</td><td>Gerar ideias extras; a turma critica cada uma</td><td>Ideia escolhida + motivo</td></tr><tr><td>4 · Construir</td><td>Protótipo (maquete, cartaz, app simples, planilha, campanha)</td><td>Rascunho de texto, cálculo, código simples</td><td>Protótipo v1</td></tr><tr><td>5 · Testar</td><td>Testa com quem sofre o problema; ouve críticas; melhora</td><td>Resumir o retorno das pessoas</td><td>Protótipo v2 + o que mudou</td></tr><tr><td>6 · Mostrar</td><td>Apresenta para gente de fora (pais, outra turma, a direção)</td><td>— (sem IA na apresentação)</td><td>Apresentação + portfólio</td></tr></table>
-<h2>Regras da IA no projeto</h2>
+</div><div class="sec"><h2>Regras da IA no projeto</h2>
 <ul>
 <li>A IA é usada na frente do professor ou com o registro do que foi pedido a ela (o prompt e a resposta vão para o diário do grupo).</li>
 <li>Tudo que a IA afirma é conferido em outra fonte antes de entrar no trabalho.</li>
 <li>A IA não escreve a apresentação final nem fala pelo grupo.</li>
 <li>Respeitar a idade mínima de cada serviço; com alunos menores, quem opera a ferramenta é o professor.</li>
 </ul>
-<h2>Como avaliar</h2>
+</div><div class="sec"><h2>Como avaliar</h2>
 <p>Use a &quot;Rubrica das habilidades humanas&quot; (folha 03). A nota sai do que foi CONSTRUÍDO e de COMO o grupo trabalhou, não de decoreba.</p>
 </div><div class="bl">
 <p>Kit Vida 2040 · grátis no INEMA.CLUB · <a href="https://inematds.github.io/vida2040/guia/">https://inematds.github.io/vida2040/guia/</a></p></div></section><section class="folha" id="professores-02-portfolio-no-lugar-da-prova"><div class="trilha">Professores</div><div class="bl"><h1>Portfólio no lugar (ou ao lado) da prova</h1>
 <p class="nota">Para professores e coordenação. A aposta deste kit: em 2040, o diploma pesa menos como prova de conhecimento e o que a pessoa já FEZ pesa mais. Ninguém precisa abolir a prova amanhã. Dá para começar com o portfólio ao lado dela.</p>
-<h2>O que entra no portfólio do aluno</h2>
+</div><div class="sec"><h2>O que entra no portfólio do aluno</h2>
 <p>Cada item tem 4 partes (uma página, ou um slide):</p>
 <ul>
 <li><strong>O problema</strong> — o que era e para quem.</li>
@@ -175,14 +175,14 @@ th{background:#f5e6c8} .nota{background:#faf4e6;border-left:4px solid #E2A23B;pa
 <li><strong>O que deu errado e o que eu mudei</strong> — o erro é parte da prova.</li>
 <li><strong>O que eu aprendi</strong> — uma habilidade, em uma frase.</li>
 </ul>
-<h2>Ritmo sugerido</h2>
+</div><div class="sec"><h2>Ritmo sugerido</h2>
 <table><tr><th>Ano</th><th>Itens por bimestre</th><th>Formato</th></tr><tr><td>Fundamental I</td><td>1</td><td>Pasta de papel com fotos e desenhos</td></tr><tr><td>Fundamental II</td><td>1 a 2</td><td>Pasta física ou digital (documento compartilhado)</td></tr><tr><td>Ensino médio</td><td>2</td><td>Portfólio digital com links; uma apresentação por semestre</td></tr></table>
-<h2>Como mostrar</h2>
+</div><div class="sec"><h2>Como mostrar</h2>
 <ul>
 <li>Uma vez por semestre, a &quot;feira dos portfólios&quot;: cada aluno mostra 1 item para pessoas de fora.</li>
 <li>Ao fim do ano, o aluno escolhe os 3 melhores itens e escreve por que escolheu.</li>
 </ul>
-<h2>Perguntas para a coordenação</h2>
+</div><div class="sec"><h2>Perguntas para a coordenação</h2>
 <ul>
 <li><span class="cx">☐</span> Onde os portfólios ficam guardados de um ano para o outro?</li>
 <li><span class="cx">☐</span> Quem vê (família, próximo professor)?</li>
@@ -198,19 +198,19 @@ th{background:#f5e6c8} .nota{background:#faf4e6;border-left:4px solid #E2A23B;pa
 </div><div class="bl">
 <p>Kit Vida 2040 · grátis no INEMA.CLUB · <a href="https://inematds.github.io/vida2040/guia/">https://inematds.github.io/vida2040/guia/</a></p></div></section><section class="folha" id="professores-04-ia-na-sala"><div class="trilha">Professores</div><div class="bl"><h1>IA na sala de aula: o combinado da turma</h1>
 <p class="nota">Para colar na parede da sala. O professor lê com a turma no primeiro dia e todos assinam.</p>
-<h2>O que a IA pode fazer por nós</h2>
+</div><div class="sec"><h2>O que a IA pode fazer por nós</h2>
 <ul>
 <li>Explicar de outro jeito uma coisa que eu não entendi.</li>
 <li>Sugerir ideias, perguntas e caminhos.</li>
 <li>Ajudar no rascunho, na conta e na organização.</li>
 </ul>
-<h2>O que a IA não faz por nós</h2>
+</div><div class="sec"><h2>O que a IA não faz por nós</h2>
 <ul>
 <li>Não faz a prova nem o trabalho no meu lugar.</li>
 <li>Não decide pelo grupo.</li>
 <li>Não fala por mim na apresentação.</li>
 </ul>
-<h2>Nossas 5 regras</h2>
+</div><div class="sec"><h2>Nossas 5 regras</h2>
 <ul>
 <li><strong>Conferir:</strong> o que a IA diz, a gente checa em outra fonte.</li>
 <li><strong>Registrar:</strong> o que eu pedi e o que ela respondeu vão para o diário do grupo.</li>
@@ -218,7 +218,7 @@ th{background:#f5e6c8} .nota{background:#faf4e6;border-left:4px solid #E2A23B;pa
 <li><strong>Proteger:</strong> nada de nome completo, endereço, foto de colega ou senha em ferramenta de IA.</li>
 <li><strong>Perguntar a gente:</strong> dúvida sobre sentimento, briga ou problema pessoal vai primeiro para uma pessoa de confiança.</li>
 </ul>
-<h2>Para o professor</h2>
+</div><div class="sec"><h2>Para o professor</h2>
 <ul>
 <li>Respeite a idade mínima de cada serviço de IA; com turmas menores, quem opera a ferramenta é você, projetando na lousa.</li>
 <li>O MEC já publicou orientação sobre IA na educação básica; vale conferir a da sua rede antes de começar.</li>
@@ -229,31 +229,31 @@ th{background:#f5e6c8} .nota{background:#faf4e6;border-left:4px solid #E2A23B;pa
 </div><div class="bl">
 <p>Kit Vida 2040 · grátis no INEMA.CLUB · <a href="https://inematds.github.io/vida2040/guia/">https://inematds.github.io/vida2040/guia/</a></p></div></section><section class="folha" id="criancas-01-missoes-por-idade"><div class="trilha">Crianças (com um adulto)</div><div class="bl"><h1>Missões por idade (criança + adulto)</h1>
 <p class="nota">Para fazer junto, no fim de semana. Cada missão termina com algo REAL para guardar no portfólio. Regra de ouro: a criança decide e constrói; o adulto ajuda e, quando houver IA, opera a ferramenta na conta dele.</p>
-<h2>4 a 6 anos — &quot;Eu construo&quot;</h2>
+</div><div class="sec"><h2>4 a 6 anos — &quot;Eu construo&quot;</h2>
 <ul>
 <li><strong>A cidade de caixa</strong> — montar uma rua com caixas e desenhar quem mora em cada casa. Foto para o portfólio.</li>
 <li><strong>A receita da família</strong> — cozinhar uma receita com um avô ou uma avó e desenhar os passos.</li>
 <li><strong>O que tem lá fora</strong> — passeio de 30 min e contar 10 coisas vivas que a gente viu.</li>
 </ul>
-<h2>7 a 9 anos — &quot;Eu construo com a IA ao lado&quot;</h2>
+</div><div class="sec"><h2>7 a 9 anos — &quot;Eu construo com a IA ao lado&quot;</h2>
 <ul>
 <li><strong>O livro da nossa história</strong> — a criança inventa uma história; o adulto pede à IA ideias de ilustração; a criança desenha a dela e escolhe.</li>
 <li><strong>Detetive do falso</strong> — o adulto mostra 3 imagens (uma feita por IA); a criança descobre qual é e explica como.</li>
 <li><strong>O jogo de tabuleiro</strong> — criar regras de um jogo, testar com a família e mudar o que não funcionou.</li>
 </ul>
-<h2>10 a 12 anos — &quot;Eu resolvo um problema&quot;</h2>
+</div><div class="sec"><h2>10 a 12 anos — &quot;Eu resolvo um problema&quot;</h2>
 <ul>
 <li><strong>O problema da casa</strong> — escolher um problema (bagunça dos sapatos, conta de luz, horta) e construir uma solução em 2 semanas.</li>
 <li><strong>A planilha da mesada</strong> — montar com o adulto uma planilha de gastos e metas; a IA ajuda nas fórmulas, a criança explica cada uma.</li>
 <li><strong>Entrevista com um avô</strong> — perguntar como era o trabalho dele aos 14 anos e comparar com o que a criança imagina para 2040.</li>
 </ul>
-<h2>13 a 15 anos — &quot;Eu entrego para alguém de fora&quot;</h2>
+</div><div class="sec"><h2>13 a 15 anos — &quot;Eu entrego para alguém de fora&quot;</h2>
 <ul>
 <li><strong>O projeto de 6 semanas</strong> — escolher um problema do bairro e seguir a folha de professores (pode ser em casa).</li>
 <li><strong>Ajudar um negócio de verdade</strong> — fazer um cartaz, um cardápio ou uma página simples para um comércio da família ou do bairro.</li>
 <li><strong>Aprender em 6 semanas</strong> — escolher uma habilidade (editar vídeo, programar um jogo simples, fotografia) e mostrar o resultado.</li>
 </ul>
-<h2>Depois de cada missão</h2>
+</div><div class="sec"><h2>Depois de cada missão</h2>
 <ul>
 <li><span class="cx">☐</span> Tirei foto / guardei o arquivo.</li>
 <li><span class="cx">☐</span> Preenchi a folha &quot;Meu Portfólio&quot;.</li>
@@ -263,18 +263,18 @@ th{background:#f5e6c8} .nota{background:#faf4e6;border-left:4px solid #E2A23B;pa
 <p>Kit Vida 2040 · grátis no INEMA.CLUB · <a href="https://inematds.github.io/vida2040/guia/">https://inematds.github.io/vida2040/guia/</a></p></div></section><section class="folha" id="criancas-02-meu-portfolio"><div class="trilha">Crianças (com um adulto)</div><div class="bl"><h1>Meu Portfólio — &quot;O que eu fiz&quot;</h1>
 <p class="nota">Uma folha por coisa que você construiu. Guarde todas numa pasta. Em 2040, o que você FEZ vai contar muito.</p>
 <p>Meu nome: ____________________   Data: ____/____/______   Missão nº ____</p>
-<h2>1. O problema (o que eu quis resolver ou criar)</h2>
+</div><div class="sec"><h2>1. O problema (o que eu quis resolver ou criar)</h2>
 <p>______________________________________________________________________</p>
-<h2>2. O que eu fiz (cole a foto ou desenhe aqui)</h2>
+</div><div class="sec"><h2>2. O que eu fiz (cole a foto ou desenhe aqui)</h2>
 <div class="caixa"></div>
-<h2>3. O que deu errado e o que eu mudei</h2>
+</div><div class="sec"><h2>3. O que deu errado e o que eu mudei</h2>
 <p>______________________________________________________________________</p>
-<h2>4. Quem me ajudou (pessoa ou ferramenta)</h2>
+</div><div class="sec"><h2>4. Quem me ajudou (pessoa ou ferramenta)</h2>
 <p>______________________________________________________________________</p>
 <p>Se usei IA: o que eu pedi e o que eu conferi? ______________________________</p>
-<h2>5. O que eu aprendi (uma frase)</h2>
+</div><div class="sec"><h2>5. O que eu aprendi (uma frase)</h2>
 <p>______________________________________________________________________</p>
-<h2>6. Para quem eu mostrei</h2>
+</div><div class="sec"><h2>6. Para quem eu mostrei</h2>
 <p>______________________________________________________________________</p>
 <p>Minha nota para o meu trabalho:  ☆ ☆ ☆ ☆ ☆</p>
 </div><div class="bl">

@@ -48,7 +48,7 @@ def md_html(md):
         elif s.startswith("### "):
             out.append(f"<h3>{inline(s[4:])}</h3>")
         elif s.startswith("## "):
-            out.append(f"<h2>{inline(s[3:])}</h2>")
+            out.append(f'</div><div class="sec"><h2>{inline(s[3:])}</h2>')
         elif s.startswith("# "):
             out.append(f"<h1>{inline(s[2:])}</h1>")
         elif s.startswith(">"):
@@ -92,9 +92,9 @@ table{{border-collapse:collapse;width:100%;margin:8px 0;font-size:13px}} td,th{{
 th{{background:#f5e6c8}} .nota{{background:#faf4e6;border-left:4px solid #E2A23B;padding:8px 12px;font-size:14px}}
 .cx{{font-size:18px}} .caixa{{border:2px dashed #999;height:180px;margin:8px 0}} .trilha{{font-size:12px;color:#854d0e;text-transform:uppercase;letter-spacing:.08em}}
 .folha{{padding-top:12px}} .capa h1{{font-size:34px}} a{{color:#854d0e}}
-.cartoes .bl+.bl{{border:2px dashed #777;border-radius:10px;padding:6px 14px;margin:12px 0}} .cartoes .bl+.bl::before{{content:"✂ recorte na linha tracejada · faça com um adulto";font-size:11px;color:#666}}
-.cartoes .bl,tr,li,.nota,.caixa{{break-inside:avoid;page-break-inside:avoid}} h1,h2,h3{{break-after:avoid;page-break-after:avoid}}
-@media print{{body{{font-size:13px;line-height:1.3}} td,th{{padding:4px;height:auto}} h1{{margin:6px 0}} .folha{{page-break-before:always}} .naoimprime{{display:none}} body{{padding:0}}}}
+.cartoes .bl+.bl:has(h3){{border:2px dashed #777;border-radius:10px;padding:6px 14px;margin:12px 0}} .cartoes .bl+.bl:has(h3)::before{{content:"✂ recorte na linha tracejada · faça com um adulto";font-size:11px;color:#666}}
+.cartoes .bl,tr,li,ul,.nota,.caixa{{break-inside:avoid;page-break-inside:avoid}} h1,h2,h3{{break-after:avoid;page-break-after:avoid}}
+@media print{{body{{font-size:13px;line-height:1.3}} td,th{{padding:4px;height:20px}} .sec{{break-inside:avoid;page-break-inside:avoid}} h1{{margin:6px 0}} .folha{{page-break-before:always}} .naoimprime{{display:none}} body{{padding:0}}}}
 </style></head><body>
 <section class="capa"><h1>Kit Vida 2040</h1>
 <p>Folhas para pais, professores e crianças se prepararem para o mundo de 2040, quando quem nasceu em 2026 terá 14 anos.</p>
