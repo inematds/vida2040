@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vida 2040 — tu hijo tendrá 14 años en 2040: prepara tu casa y la escuela esta semana</title>
+<meta name="description" content="Menos peso del diploma, menos tiempo en la oficina y una jubilación más gradual. El kit Vida 2040 ayuda a padres y docentes a preparar a los niños sin miedo. Gratis.">
+<meta property="og:title" content="Vida 2040: prepara a tu hijo para 2040, sin miedo">
+<meta property="og:description" content="Kit para padres, docentes y niños. Puedes imprimirlo y usarlo esta semana. Gratis en inema.club.">
+<meta property="og:image" content="https://inematds.github.io/vida2040/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/vida2040/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/vida2040/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/vida2040/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
+
+/* só as cenas deste guia */
+.v1,.v2,.v3{padding:14px 6px;display:flex;flex-direction:column;gap:12px;font-size:.92rem}
+.v1-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.v1-b,.v1-s,.v1-pf,.v1-ok,.v2-p,.v2-q li,.v3 i,.v3-ok{opacity:.18;transition:opacity .45s,transform .45s,border-color .45s}
+.v1-b{border:1px solid var(--line,#333);border-radius:10px;padding:8px 10px}
+.v1-b.on,.v1-s.on,.v1-pf.on,.v1-ok.on,.v2-p.on,.v2-q li.on,.v3 i.on,.v3-ok.on{opacity:1}
+.v1-b.cur,.v2-p.cur{border-color:var(--amb);transform:translateY(-3px)}
+.v1-pf{border:1px dashed var(--amb);border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:4px}
+.v1-pf span{font-size:.8rem;opacity:.85}
+.v1-ok,.v3-ok{color:var(--amb);font-weight:700;margin:0}
+.v2-linha{display:flex;gap:8px;justify-content:space-between}
+.v2-p{flex:1;border:1px solid var(--line,#333);border-radius:10px;padding:8px;text-align:center;display:flex;flex-direction:column;font-size:.8rem}
+.v2-p b{font-size:.95rem}
+.v2-q{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px}
+.v3-sem{display:grid;grid-template-columns:repeat(7,1fr);font-size:.72rem;text-align:center;opacity:.7}
+.v3-l{display:flex;gap:6px;flex-wrap:wrap}
+.v3 i{font-style:normal;border:1px solid var(--line,#333);border-radius:8px;padding:5px 8px}
+@media (prefers-reduced-motion:reduce){.v1 *,.v2 *,.v3 *{transition:none}}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">🧒 Vida 2040</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Secciones"><a href="#jeitos">3 pasos</a><a href="#importantes">Temas</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a></nav>
+  <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="h-top">
+<h1>
+<span class="marcao"><span class="nm">Vida 2040</span> <span class="esp">kit para padres, docentes y niños</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">Tu hijo y el año 2040.</span> <span class="l">Su mundo ya cambió.</span> <span class="l">Prepara tu casa hoy.</span></span>
+</h1>
+<p class="lead">Una publicación viral dice que los niños de hoy vivirán sin título, sin oficina y sin jubilación. La mitad de eso tiene sentido, pero el miedo no ayuda. Vida 2040 convierte esa idea en hojas para imprimir. Así, la familia y la escuela pueden empezar esta semana con calma.</p>
+</div>
+<figure class="f2"><img alt="Banner de Vida 2040: prepara la casa y la escuela esta semana, sin miedo" height="788" src="../assets/banner-es.jpg" width="1400"/></figure>
+<div class="h-bot">
+<div class="cta">
+<a class="btn" href="#comecar">Copiar la instrucción y empezar</a>
+<a class="btn ghost" href="../kit/imprimir/index.html" target="_blank" rel="noopener">Abrir las hojas para imprimir</a>
+</div>
+<ul class="fatos">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Gratis. Solo tienes que imprimir, conversar y hacer las actividades. No necesitas saber de tecnología.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Tres rutas: una para padres, otra para docentes y otra para el niño con un adulto.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Solo cifras con una fuente publicada (Cetic.br, Fórum Econômico Mundial, OCDE, IBGE).</span></li>
+</ul>
+</div>
+<figure class="f1"><img alt="Un padre y su hijo construyen algo juntos en la mesa de casa" height="733" src="../assets/hero.jpg" width="1100"/></figure>
+</div></header>
+
+<main>
+
+<section id="resumo"><div class="wrap"><div class="col">
+<p class="kicker">En una frase</p>
+<p class="frase"><strong>Quieres que tu hijo llegue a 2040 con ilusión por el futuro, sin miedo.</strong> Este kit gratuito trae 11 hojas organizadas en tres rutas:</p>
+<ul class="tres-j">
+<li>padres y cuidadores: el plan familiar, la revisión cada 18 meses, los acuerdos sobre lo que hacemos las personas y la conversación sobre 2040;</li>
+<li>docentes: un proyecto de 6 semanas, el portafolio junto al examen, una guía de evaluación y el acuerdo sobre el uso de la IA en el aula;</li>
+<li>niños, siempre con una persona adulta: misiones por edad (4 a 15 años), «Mi portafolio» y tarjetas de superpoderes humanos.</li>
+</ul>
+<p class="mut">Quien nace en 2026 cumple 14 años en 2040. Es toda una infancia. El kit te ayuda a prepararte para un futuro posible.</p>
+<h2 style="margin-top:44px">Qué es la «vida en 2040»</h2>
+<p class="sub">Imagina este futuro. El diploma sirve sobre todo para mostrar con quién aprendiste. El trabajo se organiza en proyectos con fecha de cierre. La jubilación se vuelve parte de una carrera con varias etapas e ingresos de distintas fuentes. Nadie sabe cuándo podrían darse esos cambios. Sea cual sea el futuro, hoy puedes prepararte de la misma manera.</p>
+
+<p class="analogia"><b>Como en el día a día:</b> es como preparar a tu hijo para un viaje largo sin saber qué tiempo hará al llegar. Le enseñas a hacer la maleta, a cambiarse de ropa y a pedir ayuda.</p>
+</div></div></section>
+
+
+
+
+
+<section id="quem"><div class="wrap">
+<p class="kicker">Para quién</p>
+<h2>Es para ti si…</h2>
+<div class="publicos">
+<article class="pub"><img alt="Una madre y su hija miran juntas un plan impreso en la mesa de la cocina" class="quem-img" height="507" loading="lazy" src="../assets/quem-pais.jpg" width="760"/>
+<h3>Eres mamá, papá o tienes a un menor a tu cargo</h3>
+<p>Leíste sobre «el fin del diploma» y se te hizo un nudo en el estómago. Quieres saber qué puedes hacer en casa esta semana sin tener que especializarte en IA.</p>
+<p class="usa">Usa (en portugués): <a href="https://github.com/inematds/vida2040/blob/main/kit/pais/01-plano-da-familia-2040.md" target="_blank" rel="noopener">Plan familiar</a> · <a href="https://github.com/inematds/vida2040/blob/main/kit/pais/02-revisao-18-meses.md" target="_blank" rel="noopener">Revisión a los 18 meses</a> · <a href="https://github.com/inematds/vida2040/blob/main/kit/pais/03-combinados-do-humano.md" target="_blank" rel="noopener">Acuerdos sobre lo que hacemos las personas</a> · <a href="https://github.com/inematds/vida2040/blob/main/kit/pais/04-conversa-com-o-filho.md" target="_blank" rel="noopener">La conversación</a></p></article>
+<article class="pub"><img alt="Una profesora en el aula con estudiantes que arman una maqueta" class="quem-img" height="507" loading="lazy" src="../assets/quem-professor.jpg" width="760"/>
+<h3>Das clases (o al profe de tu hijo le interesa)</h3>
+<p>Quieres dedicar menos tiempo a memorizar y más a resolver un problema real. Usas la IA como herramienta y diriges la actividad. Lleva las hojas a la escuela.</p>
+<p class="usa">Usa (en portugués): <a href="https://github.com/inematds/vida2040/blob/main/kit/professores/01-projeto-de-6-semanas.md" target="_blank" rel="noopener">Proyecto de 6 semanas</a> · <a href="https://github.com/inematds/vida2040/blob/main/kit/professores/02-portfolio-no-lugar-da-prova.md" target="_blank" rel="noopener">Portafolio</a> · <a href="https://github.com/inematds/vida2040/blob/main/kit/professores/03-rubrica-habilidades-humanas.md" target="_blank" rel="noopener">Guía de evaluación</a> · <a href="https://github.com/inematds/vida2040/blob/main/kit/professores/04-ia-na-sala.md" target="_blank" rel="noopener">IA en el aula</a></p></article>
+<article class="pub"><img alt="Un padre junto a su hijo, que muestra el robot de cartón que construyó" class="quem-img" height="507" loading="lazy" src="../assets/quem-crianca.jpg" width="760"/>
+<h3>Quieres hacer la actividad con tu hijo</h3>
+<p>Una misión de fin de semana para chicos de 4 a 15 años. Tu hijo decide qué hacer y lo construye con tu ayuda. Si usan IA, lo hacen desde tu cuenta y con tu hijo a tu lado.</p>
+<p class="usa">Usa (en portugués): <a href="https://github.com/inematds/vida2040/blob/main/kit/criancas/01-missoes-por-idade.md" target="_blank" rel="noopener">Misiones por edad</a> · <a href="https://github.com/inematds/vida2040/blob/main/kit/criancas/02-meu-portfolio.md" target="_blank" rel="noopener">Mi portafolio</a> · <a href="https://github.com/inematds/vida2040/blob/main/kit/criancas/03-cartoes-superpoderes-humanos.md" target="_blank" rel="noopener">Superpoderes</a></p></article>
+</div>
+</div></section>
+
+
+
+
+
+<section id="passos"><div class="wrap">
+<figure class="largo topo-sec"><img alt="Los tres pasos de Vida 2040 y las hojas del kit" height="788" loading="lazy" src="../assets/banner-grade-es.jpg" width="1400"/></figure>
+<hr class="risco"/>
+<p class="kicker">Cómo funciona</p>
+<h2>Cómo usar el kit en 4 pasos</h2>
+<p class="sub">Para el primer paso basta una noche. El resto se vuelve parte de la rutina en casa y en la escuela.</p>
+<div class="passos">
+<article class="passo">
+<header><span class="n">1</span><h3>Imprime el Plan Familiar</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Abre las hojas para imprimir y aparta el Plan Familiar 2040. Siéntate 30 minutos con quienes cuidan al niño. Anota qué edad tiene cada persona hoy y qué edad tendrá en 2040.</p></div>
+<p class="porque"><span>Por qué</span> Ver «va a tener 14» en papel ayuda a dejar de darle vueltas al tema y a hacerle un espacio en la agenda.</p>
+</article>
+<article class="passo">
+<header><span class="n">2</span><h3>Hablen sin miedo</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Usa la guía «La conversación sobre 2040». Dedícale 15 minutos en el auto o durante la cena. Haz más preguntas que responderlas. Por ejemplo, «¿qué haces que te hace perder la noción del tiempo?».</p></div>
+<p class="porque"><span>Por qué</span> Si un niño crece con entusiasmo por el futuro, suele estar mejor preparado para afrontarlo que si crece con miedo.</p>
+</article>
+<article class="passo">
+<header><span class="n">3</span><h3>El niño crea algo contigo a su lado</h3></header>
+<div class="quem"><span class="tag">El niño</span><p>Elige una misión para su edad y crea algo real. Puede ser una ciudad hecha con cajas, un libro sobre su familia o un sitio web sencillo. Registra lo que hizo en una hoja de «Mi portafolio».</p></div>
+<div class="quem"><span class="tag">Tú</span><p>Acompáñalo y, cuando la misión use IA, maneja la herramienta desde tu cuenta y a su lado.</p></div>
+<p class="porque"><span>Por qué</span> Lo que una persona ya ha HECHO suele pesar más que sus calificaciones. Puede empezar a demostrar lo que sabe hacer desde la infancia y en casa.</p>
+</article>
+<article class="passo">
+<header><span class="n">4</span><h3>La escuela se suma y la familia revisa el plan cada 18 meses</h3></header>
+<div class="quem"><span class="tag">El docente</span><p>Lleva el Proyecto de 6 Semanas al aula. La clase trabaja en grupos de 3 o 4 para resolver un problema real del barrio. El docente dirige el uso de la IA.</p></div>
+<div class="quem"><span class="tag">Tú</span><p>Agenda la revisión cada 18 meses, como una cita con el dentista. Pregúntate qué cambió, qué necesito aprender y qué puedo dejar de hacer.</p></div>
+<p class="porque"><span>Por qué</span> Las herramientas cambian rápido. Lo que suele hacer más difícil adaptarse es dejar de prestar atención a los cambios. Aprender sigue siendo posible.</p>
+</article>
+</div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+<p class="kicker">Los 3 movimientos</p>
+<h2>Tres movimientos que sirven en cualquier versión de 2040</h2>
+<p class="sub">Son la base del kit. Cada animación muestra uno de ellos en una casa como cualquier otra.</p>
+<div class="jeitos-l">
+<article class="jeito-l">
+<div class="scan" data-cena="5" data-ms="900"><div class="ctl"><span>De la caja al portafolio</span><button data-btn="" type="button">Pausar</button></div>
+<div class="v1"><div class="v1-row"><span class="v1-b" data-at="1">📦 caja</span><span class="v1-s" data-at="2">→</span><span class="v1-b" data-at="2">🏘️ la calle</span><span class="v1-s" data-at="3">→</span><span class="v1-b" data-at="3">📷 foto</span></div><div class="v1-pf" data-at="4"><b>Mi portafolio</b><span>Problema · Lo que hice · Lo que salió mal · Lo que aprendí</span></div><p class="v1-ok" data-at="5">A los 6 años, ya puede mostrar algo y decir «Lo hice yo».</p></div></div>
+<div class="jl-txt">
+<p class="num">Movimiento 1</p>
+<h3>Construir antes de recibir un puntaje</h3>
+<p class="bom">Usar las herramientas para hacer algo real con ayuda de un adulto. Aprender al construir con tus propias manos.</p>
+<p>El kit parte de una idea. En 2040, lo que ya has hecho cuenta mucho. Por eso, al terminar cada misión, los niños tienen algo que guardar. El docente puede usar el portafolio como complemento del examen.</p>
+<p class="analogia">Como en el día a día: aprendes a andar en bicicleta cuando te subes y pedaleas.</p>
+<ul class="chips"><li>Misiones por edad</li><li>Mi portafolio</li><li>Proyecto de 6 semanas</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan" data-cena="5" data-ms="900"><div class="ctl"><span>La revisión en la agenda</span><button data-btn="" type="button">Pausar</button></div>
+<div class="v2"><div class="v2-linha"><span class="v2-p" data-at="1"><b>hoy</b>revisión 1</span><span class="v2-p" data-at="2"><b>+18 meses</b>revisión 2</span><span class="v2-p" data-at="3"><b>+36 meses</b>revisión 3</span></div><ul class="v2-q"><li data-at="4">¿Qué cambió en mi trabajo?</li><li data-at="4">¿Qué aprendo ahora?</li><li data-at="5">¿Qué dejo de hacer?</li></ul></div></div>
+<div class="jl-txt">
+<p class="num">Movimiento 2</p>
+<h3>Una revisión cada 18 meses</h3>
+<p class="bom">Anótala en la agenda, como una cita con el dentista. Es para cada adulto de la casa y para los adolescentes a partir de los 12 años.</p>
+<p>Una hoja con tres preguntas. ¿Qué cambió? ¿Qué aprendo ahora? ¿Qué dejo de hacer? El kit propone 18 meses como una pauta práctica. Lo importante es hacer la revisión con regularidad.</p>
+<p class="analogia">Como en el día a día: llevas el auto al taller antes de que se arruine el motor.</p>
+<ul class="chips"><li>Revisión cada 18 meses</li><li>Plan familiar 2040</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan" data-cena="4" data-ms="900"><div class="ctl"><span>La semana de la familia</span><button data-btn="" type="button">Pausar</button></div>
+<div class="v3"><div class="v3-sem"><span>lun</span><span>mar</span><span>mié</span><span>jue</span><span>vie</span><span>sáb</span><span>dom</span></div><div class="v3-l"><i data-at="1">🍽️ cena sin pantallas</i><i data-at="1">🍽️</i><i data-at="1">🍽️</i></div><div class="v3-l"><i data-at="2">📖 libro en papel</i><i data-at="2">📖</i><i data-at="2">📖</i><i data-at="2">📖</i></div><div class="v3-l"><i data-at="3">🚶 paseo por gusto</i></div><p class="v3-ok" data-at="4">Toda la familia firma.</p></div></div>
+<div class="jl-txt">
+<p class="num">Movimiento 3</p>
+<h3>Reservar tiempo para lo humano</h3>
+<p class="bom">Una cena sin pantallas, un libro en papel, una sala llena de gente.</p>
+<p>Varias de las habilidades que más ganan importancia de aquí a 2030 se practican al convivir con otras personas. El kit destaca cuatro de ellas: pensar de forma crítica, adaptarse, crear y cultivar la curiosidad. Para desarrollarlas, reserva tiempo en la agenda. La familia firma los acuerdos. La escuela usa la rúbrica para reconocer esas habilidades.</p>
+<p class="analogia">Como en el día a día: te cepillas los dientes a la hora de siempre, aunque no tengas ganas.</p>
+<ul class="chips"><li>Acuerdos para cuidar lo humano</li><li>Tarjetas de superpoderes</li><li>Rúbrica de habilidades</li></ul>
+</div>
+</article>
+</div>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th></th><th>Construir antes de recibir un puntaje</th><th>Revisar cada 18 meses</th><th>Reservar tiempo para lo humano</th></tr></thead>
+<tbody>
+<tr><th>Quién lo hace</th><td>el niño con un adulto y el grupo con el docente</td><td>cada adulto y los adolescentes a partir de los 12 años</td><td>toda la familia</td></tr>
+<tr><th>Cuánto tiempo</th><td>una misión el fin de semana y 6 semanas en la escuela</td><td>una hora cada 18 meses</td><td>horarios fijos durante la semana</td></tr>
+<tr><th>Hojas</th><td>Misiones, Mi portafolio, Proyecto de 6 semanas</td><td>Revisión cada 18 meses, Plan familiar</td><td>Acuerdos, Superpoderes, Rúbrica</td></tr>
+</tbody>
+</table>
+</div>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+<p class="kicker">Preguntas importantes</p>
+<h2>Tres dudas antes de empezar</h2>
+<div class="questao">
+<img alt="Padre e hija usando juntos una computadora portátil en la sala" class="quem-img" height="507" loading="lazy" src="../assets/q-idade.jpg" width="760"/>
+<h3 class="q-tit">1¿Pueden los niños usar IA? ¿A qué edad?</h3>
+<p class="sub">En Brasil, el 65% de quienes tienen entre 9 y 17 años y usan internet ya usan IA generativa (Cetic.br, 2025). La IA ya forma parte de su vida. La pregunta es si la usan con alguien que los acompañe.</p>
+<div class="duas">
+<div class="bloco">
+<h3>La regla del kit</h3>
+<p>Los niños siempre usan la IA junto a un adulto y con la cuenta de ese adulto. El niño decide y crea. El adulto maneja la herramienta y conversa con él sobre lo que respondió la IA.</p>
+<p class="medido">La UNESCO propuso los 13 años como edad de referencia para usar IA generativa (2023). Muchos especialistas recomiendan esperar hasta los 16.</p>
+</div>
+<div class="bloco">
+<h3>En la escuela</h3>
+<p class="mut">La Ley 15.100/2025 restringe el uso del celular en la escuela, incluso durante el recreo, con algunas excepciones. El kit incluye un acuerdo llamado "IA en el aula". La clase lo firma el primer día y el docente se encarga de manejar la herramienta.</p>
+</div>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> piensa en el cuchillo de cocina. El niño aprende a cocinar, pero el adulto se queda con el cuchillo afilado hasta que llegue el momento de usarlo.</p>
+</div>
+<div class="questao">
+<img alt="Madre preocupada mirando el celular en el sofá por la noche" class="quem-img" height="507" loading="lazy" src="../assets/q-medo.jpg" width="760"/>
+<h3 class="q-tit">2¿Y esa publicación que te asustó?</h3>
+<p class="sub">La publicación viral dice "sin título, sin oficina, sin jubilación". Una parte refleja tendencias reales. El tono alarmista busca que la gente se asuste y la comparta.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Lo que tiene respaldo</h3>
+<ul class="lista sim">
+<li><div><strong>Las habilidades están cambiando</strong><span>El 39% de las habilidades que se piden en el trabajo cambiarán de aquí a 2030 (Foro Económico Mundial, 2025).</span></div></li>
+<li><div><strong>La gente se jubila cada vez más tarde</strong><span>Según la OCDE, la edad de jubilación sube en la mayoría de los países. La población de Brasil dejará de crecer en 2041 (IBGE).</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Lo que el kit no repite</h3>
+<ul class="lista">
+<li><div><strong>"El X% de los empleos va a desaparecer"</strong><span>No encontramos una fuente que respalde las cifras que circulan.</span></div></li>
+<li><div><strong>"Tu hijo vivirá hasta los 100"</strong><span>Según estudios recientes, pocas personas llegan a esa edad.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> piensa en un pronóstico del tiempo alarmista. Lleva el paraguas, pero sigue con tus planes.</p>
+</div>
+<div class="questao">
+<img alt="Abuelo trabajando con entusiasmo en una computadora portátil en un taller" class="quem-img" height="507" loading="lazy" src="../assets/q-cenario.jpg" width="760"/>
+<h3 class="q-tit">3¿Y si en 2040 nada de esto pasa?</h3>
+<p class="sub">Puede pasar. El "martes de 2040" muestra un futuro posible. Elegimos el kit para que siga siendo útil aunque las cosas cambien.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Si el futuro se parece al escenario</h3>
+<p>El niño llega a los 14 con un portafolio de sus proyectos y el hábito de repasar lo que sabe. También habrá desarrollado habilidades que solo se adquieren con la práctica, aunque tenga IA a mano.</p>
+</div>
+<div class="bloco">
+<h3>Si el futuro resulta distinto</h3>
+<p class="mut">Llega a los 14 después de haber hecho proyectos en familia, leído libros en papel y cenado sin pantallas. Todas esas experiencias siguen teniendo valor.</p>
+</div>
+</div>
+<p class="analogia"><b>Como en el día a día:</b> aprender a nadar. No sabes si habrá piscina en el viaje, pero saber nadar siempre puede servirte.</p>
+</div>
+</div></section>
+
+
+
+
+
+<section id="precisa"><div class="wrap">
+<p class="kicker">Antes de empezar</p>
+<h2>Qué necesitas y qué no promete el kit</h2>
+<p class="sub"><strong>Puedes hacerlo todo en papel.</strong> La IA es opcional y solo se usa en las misiones con tu acompañamiento.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Qué necesitas</h3>
+<ul class="lista sim">
+<li><div><strong>Una impresora (o un bolígrafo y un cuaderno).</strong><span>Las hojas se abren en el navegador y están listas para imprimir.</span></div></li>
+<li><div><strong>30 minutos una noche.</strong><span>Para el Plan Familiar y la primera conversación.</span></div></li>
+<li><div><strong>No tienes que pagar nada.</strong><span>El kit es gratis y abierto. Si quieres usar la IA, puedes usar la de tu cuenta.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Qué no promete el kit</h3>
+<ul class="lista">
+<li><div><strong>Saber cómo será 2040.</strong><span>Te ayuda a prepararte para un futuro posible.</span></div></li>
+<li><div><strong>Garantizar resultados para nadie.</strong><span>Ayuda a la familia y a la escuela a dar el primer paso. Cada quien sigue su propio camino.</span></div></li>
+<li><div><strong>Reemplazar a la escuela o al pediatra.</strong><span>Si tienes dudas sobre la salud, el sueño o el uso excesivo de pantallas, habla con quien cuida al niño.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+
+
+
+
+<section id="comecar"><div class="wrap"><div class="col">
+<p class="kicker">En la práctica</p>
+<h2>Para empezar hoy, pega esta instrucción en tu IA</h2>
+<ol class="tres">
+<li><p>Abre ChatGPT, Claude o la IA que ya usas.</p></li>
+<li><p>Pega la instrucción e indica la edad de tus hijos. La IA lee el kit y prepara tu plan de la semana.</p></li>
+<li><p>Imprime las hojas que te indique y ponle fecha a la primera conversación. Si prefieres hacerlo sin IA, abre directamente las hojas para imprimir.</p></li>
+</ol>
+<div class="pedido">
+<div class="pedido-barra">
+<p>El texto es para la IA. Basta con copiarlo.</p>
+<button class="btn" id="copiar" type="button">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar la instrucción</span></button>
+</div>
+<pre id="pedidoTxt">Lee el kit Vida 2040 en https://github.com/inematds/vida2040 (el README y las hojas de la carpeta kit). Soy la mamá, el papá o la persona a cargo. Mis hijos tienen estas edades: [escribe aquí]. Usa palabras sencillas y un tono tranquilo: 1) dime qué hojas imprimo primero y por qué; 2) prepara mi plan para esta semana con las tres acciones (crear antes de recibir un puntaje, revisar cada 18 meses y proteger a las personas). Indica el día y la hora; 3) elige una misión para cada hijo según su edad y dime qué hago yo y qué hace cada uno. En toda actividad con IA, estaré a su lado y usaremos mi cuenta. Usa solo los números que aparecen en el archivo FONTES.md del kit y recuerda que 2040 es un escenario, no una predicción.</pre>
+</div>
+<span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<div class="cartoes3">
+<div class="bloco"><h3>¿Solo quieres imprimir?</h3><p class="mut">Las 11 hojas están en una sola página, lista para imprimir o guardar en PDF: <a href="../../kit/imprimir/index.html" target="_blank" rel="noopener">abrir las hojas</a> (en portugués).</p></div>
+<div class="bloco"><h3>¿Dónde lo descargo?</h3><p class="mut">El kit viene en hojas y se usa sin instalar nada. Todo está en el repositorio <a href="https://github.com/inematds/vida2040" target="_blank" rel="noopener">github.com/inematds/vida2040</a>.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Puedes usar el kit sin conocimientos técnicos. Si quieres modificar las hojas, el <a href="https://github.com/inematds/vida2040/blob/main/README.es.md" target="_blank" rel="noopener">README</a> explica cómo prepararlas y revisarlas.</p></div>
+</div>
+</div></div></section>
+
+
+
+
+
+<section id="video" data-gv-secao hidden><div class="wrap">
+<p class="kicker">Videos</p>
+<h2>Mira el proyecto en video</h2>
+
+
+
+
+
+<!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
+
+
+<!-- VIDEOS:FIM -->
+</div></section>
+
+
+
+<section id="prova"><div class="wrap">
+<p class="kicker">Medido</p>
+<h2>Las cifras del kit, cada una con su fuente</h2>
+<div class="numeros">
+<div class="numero"><b>65%</b><span>de quienes tienen entre 9 y 17 años y usan internet en Brasil ya usan IA generativa (Cetic.br, TIC Kids Online Brasil 2025).</span></div>
+<div class="numero"><b>39%</b><span>de las habilidades que se piden en el trabajo cambiarán de aquí a 2030. Se crearán 170 millones de empleos y se perderán 92 millones (Foro Económico Mundial, 2025).</span></div>
+<div class="numero"><b>52 de cada 100</b><span>en 2050, en los países de la OCDE habrá 52 personas de 65 años o más por cada 100 personas de entre 20 y 64 años (33 en 2025).</span></div>
+<div class="numero"><b>2041</b><span>es el año en que la población de Brasil dejará de crecer, según la proyección del IBGE (revisión de 2024).</span></div>
+</div>
+<p class="sub" style="font-size:.93rem">Consulta las fuentes completas, con enlaces y fecha de verificación (17 de diciembre de 2026), en <a href="https://github.com/inematds/vida2040/blob/main/FONTES.md" target="_blank" rel="noopener">FONTES.md</a>. Una revisión automática comprueba las 11 hojas, el pie de página, los términos prohibidos y la versión para imprimir. Las 103 pruebas se completaron con éxito.</p>
+</div></section>
+
+
+
+
+
+<section id="perguntas"><div class="wrap"><div class="col">
+<p class="kicker">Preguntas</p>
+<h2>Preguntas antes de empezar</h2>
+<div class="faq">
+<details><summary>¿Necesito saber de IA?</summary><p>No. Puedes hacer todo en papel. La IA se usa solo en algunas misiones, con tu acompañamiento. La instrucción de arriba te ayuda a empezar.</p></details>
+<details><summary>¿Cuesta algo?</summary><p>No. El kit es gratis y abierto. Si usas una IA, puedes hacerlo con tu cuenta, sea gratuita o de pago.</p></details>
+<details><summary>Mi hijo tiene 3 años. ¿Ya le sirve?</summary><p>Ya puedes usar el Plan Familiar, los Acuerdos sobre el Rol Humano y la revisión cada 18 meses. Las misiones empiezan a los 4 años.</p></details>
+<details><summary>¿Por qué 18 meses?</summary><p>Es un plazo que elegimos por razones prácticas. Las herramientas cambian rápido. En un año y medio puedes ver qué cambió sin que pase demasiado tiempo entre revisiones.</p></details>
+<details><summary>En la escuela de mi hijo no usan nada de esto. ¿Qué hago?</summary><p>Lleva la hoja del Proyecto de 6 Semanas y la del Portafolio al docente o a la coordinación de la escuela. Pueden empezar a usar el portafolio junto con las pruebas.</p></details>
+<details><summary>¿Eso quiere decir que la universidad ya no vale la pena?</summary><p>No. La idea del kit es que el título dice cada vez menos sobre lo que sabes. Sigue siendo una forma de mostrar con quién aprendiste y qué vínculos formaste. El portafolio complementa el título.</p></details>
+</div>
+</div></div></section>
+
+
+
+
+
+<section class="fecho"><div class="wrap">
+<h2>¿Qué va a construir tu hijo esta semana?</h2>
+<p>El kit Vida 2040 es gratis en inema.club, directamente en internet.</p>
+<div class="cta"><a class="btn" href="#comecar">Copiar la instrucción y empezar</a></div>
+<p class="tresv"><a href="../../kit/imprimir/index.html" target="_blank" rel="noopener">Las hojas para imprimir</a><a href="https://github.com/inematds/vida2040" target="_blank" rel="noopener">El kit en GitHub</a><a href="https://github.com/inematds/vida2040/blob/main/FONTES.md" target="_blank" rel="noopener">Las fuentes</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Pie de página">
+    <span>Vida 2040 · kit de INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/vida2040" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
+<script>
+var T={"temaClaro": "Tema claro", "temaEscuro": "Tema oscuro", "copiado": "Copiado", "avisoCopiado": "Instrucción copiada.", "selecione": "Selecciona el texto y copia", "pausar": "Pausar", "repetir": "Repetir"};
+(function(){
+  var K='vida2040-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>

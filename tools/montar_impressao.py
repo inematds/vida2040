@@ -44,7 +44,7 @@ def md_html(md):
         if not s:
             continue
         if s == "---":
-            out.append("<hr>")
+            out.append("</div><div class=\"bl\">")
         elif s.startswith("### "):
             out.append(f"<h3>{inline(s[4:])}</h3>")
         elif s.startswith("## "):
@@ -66,7 +66,7 @@ def md_html(md):
     fecha_tabela()
     if lista:
         out.append("</ul>")
-    return "\n".join(out)
+    return '<div class="bl">' + "\n".join(out) + "</div>"
 
 
 def main():
@@ -78,7 +78,8 @@ def main():
             titulo = md.splitlines()[0].lstrip("# ").strip()
             ancora = f"{pasta}-{f.stem}"
             indice.append(f'<li><a href="#{ancora}">{html.escape(titulo)}</a></li>')
-            partes.append(f'<section class="folha" id="{ancora}"><div class="trilha">{nome}</div>{md_html(md)}</section>')
+            classe = "folha cartoes" if "recortar" in md.lower() else "folha"
+            partes.append(f'<section class="{classe}" id="{ancora}"><div class="trilha">{nome}</div>{md_html(md)}</section>')
         indice.append("</ul>")
     doc = f"""<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -89,9 +90,11 @@ h1{{font-family:Sora,Arial,sans-serif;font-size:26px;border-bottom:4px solid #E2
 h2{{font-size:18px;margin-top:18px}} h3{{font-size:16px;margin:10px 0 2px}}
 table{{border-collapse:collapse;width:100%;margin:8px 0;font-size:13px}} td,th{{border:1px solid #999;padding:6px;vertical-align:top;height:22px}}
 th{{background:#f5e6c8}} .nota{{background:#faf4e6;border-left:4px solid #E2A23B;padding:8px 12px;font-size:14px}}
-.cx{{font-size:18px}} .caixa{{border:2px dashed #999;height:220px;margin:8px 0}} .trilha{{font-size:12px;color:#854d0e;text-transform:uppercase;letter-spacing:.08em}}
+.cx{{font-size:18px}} .caixa{{border:2px dashed #999;height:180px;margin:8px 0}} .trilha{{font-size:12px;color:#854d0e;text-transform:uppercase;letter-spacing:.08em}}
 .folha{{padding-top:12px}} .capa h1{{font-size:34px}} a{{color:#854d0e}}
-@media print{{.folha{{page-break-before:always}} .naoimprime{{display:none}} body{{padding:0}}}}
+.cartoes .bl+.bl{{border:2px dashed #777;border-radius:10px;padding:6px 14px;margin:12px 0}} .cartoes .bl+.bl::before{{content:"✂ recorte na linha tracejada · faça com um adulto";font-size:11px;color:#666}}
+.cartoes .bl,tr,li,.nota,.caixa{{break-inside:avoid;page-break-inside:avoid}} h1,h2,h3{{break-after:avoid;page-break-after:avoid}}
+@media print{{body{{font-size:13px;line-height:1.3}} td,th{{padding:4px;height:auto}} h1{{margin:6px 0}} .folha{{page-break-before:always}} .naoimprime{{display:none}} body{{padding:0}}}}
 </style></head><body>
 <section class="capa"><h1>Kit Vida 2040</h1>
 <p>Folhas para pais, professores e crianças se prepararem para o mundo de 2040, quando quem nasceu em 2026 terá 14 anos.</p>

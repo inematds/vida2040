@@ -1,6 +1,8 @@
 # Vida 2040 — kit para pais, professores e crianças
 
-**🇧🇷 Português** (versões em inglês e espanhol chegam com o guia)
+[![Vida 2040](guia/assets/banner.jpg)](https://inematds.github.io/vida2040/guia/)
+
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 📖 Guia: **https://inematds.github.io/vida2040/guia/** · 🖨️ Folhas para imprimir: [`kit/imprimir/index.html`](kit/imprimir/index.html)
 
@@ -33,6 +35,15 @@ Só números com fonte publicada (lista completa em [FONTES.md](FONTES.md)): Cet
 adolescentes de 9 a 17 anos que usam internet já usam IA generativa), Fórum Econômico Mundial (Future of Jobs 2025), OCDE (Pensions at a
 Glance 2025), IBGE (projeção da população, revisão 2024), McCrindle (Geração Beta, 2025–2039), Lei 15.100/2025 e UNESCO (2023).
 A "terça-feira de 2040" do vídeo é um cenário, não uma previsão.
+
+## Onde baixar?
+
+Não há instalador: é um kit de folhas. Tudo fica no repositório **https://github.com/inematds/vida2040**.
+Para só imprimir, abra [as folhas para imprimir](https://inematds.github.io/vida2040/kit/imprimir/).
+
+## Pedido para colar na IA
+
+> Leia o kit Vida 2040 em https://github.com/inematds/vida2040 (o README e as folhas da pasta kit). Eu sou mãe/pai/responsável e meus filhos têm estas idades: [escreva aqui]. Em linguagem simples e sem me assustar: 1) me diga quais folhas eu imprimo primeiro e por quê; 2) monte o meu plano desta semana com os três movimentos (construir antes de ter nota, revisão a cada 18 meses, proteger o humano), com dia e horário; 3) escolha uma missão para cada filho, pela idade, e me diga o que eu faço e o que a criança faz. Toda atividade com IA é comigo ao lado, na minha conta. Use só os números que estão no FONTES.md do kit e lembre que 2040 é um cenário, não uma previsão.
 
 ## Veja também
 [superprofessores](https://github.com/inematds/SuperProf) (formação em IA para educadores) ·

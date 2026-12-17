@@ -41,7 +41,7 @@ imp = RAIZ / "kit/imprimir/index.html"
 ok(imp.exists(), "kit/imprimir/index.html não existe")
 if imp.exists():
     h = imp.read_text(encoding="utf-8")
-    ok(h.count('class="folha"') == sum(len(v) for v in FOLHAS.values()), "imprimir: número de folhas errado")
+    ok(len(re.findall(r'class="folha[ "]', h)) == sum(len(v) for v in FOLHAS.values()), "imprimir: número de folhas errado")
     ok("[ ]" not in h, "imprimir: caixa de marcar não convertida")
 
 for m in falhas:
