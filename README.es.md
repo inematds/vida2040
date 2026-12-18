@@ -8,6 +8,8 @@
 
 🎬 Video (en portugués): [“2040: sem diploma, sem escritório, sem aposentadoria. Ameaça ou libertação?”](https://www.youtube.com/watch?v=drWu7dm8cvA)
 
+🎬 Video (en portugués): [“A aposentadoria de um degrau só acabou: como planejar a família para 2040”](https://www.youtube.com/watch?v=VGj_fGDLMhU)
+
 🎬 Short (en portugués): [“Seu filho não vai se aposentar? A conta mudou (aposentadoria de um degrau só acabou)”](https://www.youtube.com/watch?v=Z1QweHzjPSM)
 
 ## Qué es
