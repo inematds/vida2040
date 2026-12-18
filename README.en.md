@@ -6,6 +6,8 @@
 
 📖 Guide **https://inematds.github.io/vida2040/guia/en/** · 🖨️ Printable sheets (in Portuguese) [`kit/imprimir/index.html`](kit/imprimir/index.html)
 
+🎬 Video (in Portuguese): [“2040: sem diploma, sem escritório, sem aposentadoria. Ameaça ou libertação?”](https://www.youtube.com/watch?v=drWu7dm8cvA)
+
 ## What it is
 
 A viral post says children born after 2025 will live without diplomas, offices, or retirement.
