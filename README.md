@@ -8,6 +8,8 @@
 
 🎬 Vídeo: [2040: sem diploma, sem escritório, sem aposentadoria. Ameaça ou libertação?](https://www.youtube.com/watch?v=drWu7dm8cvA)
 
+🎬 Short: [Seu filho não vai se aposentar? A conta mudou (aposentadoria de um degrau só acabou)](https://www.youtube.com/watch?v=Z1QweHzjPSM)
+
 ## O que é
 
 Um post viral diz que as crianças nascidas depois de 2025 vão viver sem diploma, sem escritório e sem aposentadoria.

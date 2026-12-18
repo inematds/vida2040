@@ -8,6 +8,8 @@
 
 🎬 Video (in Portuguese): [“2040: sem diploma, sem escritório, sem aposentadoria. Ameaça ou libertação?”](https://www.youtube.com/watch?v=drWu7dm8cvA)
 
+🎬 Short (in Portuguese): [“Seu filho não vai se aposentar? A conta mudou (aposentadoria de um degrau só acabou)”](https://www.youtube.com/watch?v=Z1QweHzjPSM)
+
 ## What it is
 
 A viral post says children born after 2025 will live without diplomas, offices, or retirement.

@@ -8,6 +8,8 @@
 
 🎬 Video (en portugués): [“2040: sem diploma, sem escritório, sem aposentadoria. Ameaça ou libertação?”](https://www.youtube.com/watch?v=drWu7dm8cvA)
 
+🎬 Short (en portugués): [“Seu filho não vai se aposentar? A conta mudou (aposentadoria de um degrau só acabou)”](https://www.youtube.com/watch?v=Z1QweHzjPSM)
+
 ## Qué es
 
 Una publicación viral dice que los niños nacidos después de 2025 vivirán sin título, sin oficina y sin jubilación.
