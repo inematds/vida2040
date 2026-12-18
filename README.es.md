@@ -12,6 +12,8 @@
 
 🎬 Short (en portugués): [“Seu filho não vai se aposentar? A conta mudou (aposentadoria de um degrau só acabou)”](https://www.youtube.com/watch?v=Z1QweHzjPSM)
 
+🎬 Short (en portugués): [“2040: diploma, escritório e aposentadoria vão morrer. E isso é bom?”](https://www.youtube.com/watch?v=d9eTF9HMAus)
+
 ## Qué es
 
 Una publicación viral dice que los niños nacidos después de 2025 vivirán sin título, sin oficina y sin jubilación.

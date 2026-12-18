@@ -12,6 +12,8 @@
 
 🎬 Short: [Seu filho não vai se aposentar? A conta mudou (aposentadoria de um degrau só acabou)](https://www.youtube.com/watch?v=Z1QweHzjPSM)
 
+🎬 Short: [2040: diploma, escritório e aposentadoria vão morrer. E isso é bom?](https://www.youtube.com/watch?v=d9eTF9HMAus)
+
 ## O que é
 
 Um post viral diz que as crianças nascidas depois de 2025 vão viver sem diploma, sem escritório e sem aposentadoria.

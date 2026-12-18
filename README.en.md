@@ -12,6 +12,8 @@
 
 🎬 Short (in Portuguese): [“Seu filho não vai se aposentar? A conta mudou (aposentadoria de um degrau só acabou)”](https://www.youtube.com/watch?v=Z1QweHzjPSM)
 
+🎬 Short (in Portuguese): [“2040: diploma, escritório e aposentadoria vão morrer. E isso é bom?”](https://www.youtube.com/watch?v=d9eTF9HMAus)
+
 ## What it is
 
 A viral post says children born after 2025 will live without diplomas, offices, or retirement.
