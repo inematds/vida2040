@@ -58,6 +58,28 @@ Para só imprimir, abra [as folhas para imprimir](https://inematds.github.io/vid
 [IAcao](https://github.com/inematds/IAcao) (RPG educacional de competências do século XXI) ·
 [cinco-futuros](https://github.com/inematds/cinco-futuros) (agenda para os 5 futuros da IA).
 
+## O que vem no kit
+
+Este kit serve para preparar a casa e a escola para um cenário provável de 2040, sem medo, com folhas simples para conversar, planejar e construir junto com a criança. Para isso, você recebe:
+
+**As folhas das três trilhas**
+
+- **[Plano da Família 2040](kit/pais/01-plano-da-familia-2040.md)**: reúne numa folha quem mora na casa, os três movimentos da família e as habilidades para treinar no semestre.
+- **[Revisão a cada 18 meses](kit/pais/02-revisao-18-meses.md)**: pergunta a cada adulto o que mudou no trabalho, o que aprender agora e o que largar.
+- **[Combinados do Humano](kit/pais/03-combinados-do-humano.md)**: traz combinados para a família assinar, como jantar sem tela, livro de papel e cuidados com a IA.
+- **[A conversa sobre 2040](kit/pais/04-conversa-com-o-filho.md)**: guia uma conversa de 15 minutos com o filho, com perguntas por idade e frases que ajudam.
+- **[Projeto de 6 Semanas](kit/professores/01-projeto-de-6-semanas.md)**: organiza a turma para resolver um problema real, com uma entrega por semana e regras para usar a IA.
+- **[Portfólio e rubrica do professor](kit/professores)**: traz duas folhas em português: como guardar o que o aluno fez, ao lado da prova, e notas de 1 a 4 para seis habilidades.
+- **[IA na sala: o combinado da turma](kit/professores/04-ia-na-sala.md)**: mostra o que a IA pode e não pode fazer pela turma, com cinco regras para ler juntos e assinar.
+- **[Missões por idade](kit/criancas/01-missoes-por-idade.md)**: sugere 12 missões dos 4 aos 15 anos, para a criança fazer com um adulto e guardar o resultado.
+- **[Meu Portfólio e cartões de superpoderes](kit/criancas)**: traz duas folhas em português: uma registra o que a criança construiu, a outra tem seis cartões de desafios para recortar.
+
+**O que vem junto**
+
+- **[Folhas prontas para imprimir](kit/imprimir/index.html)**: junta as 11 folhas, em português, numa página só, que abre no navegador e já sai arrumada para papel A4.
+- **[Pedido pronto para a sua IA](README.md)**: pede à IA que indique as folhas para começar, um plano da semana e uma missão por filho, pela idade.
+- **[Lista de fontes](FONTES.md)**: mostra de onde vem cada número usado no kit, como cada fonte foi lida e o que o kit não afirma.
+
 ---
 
 ## O processo, do início ao fim

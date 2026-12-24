@@ -58,6 +58,28 @@ Si solo quieres imprimir, abre [las hojas para imprimir](https://inematds.github
 [IAcao](https://github.com/inematds/IAcao) (juego de rol educativo sobre competencias del siglo XXI) ·
 [cinco-futuros](https://github.com/inematds/cinco-futuros) (agenda para los 5 futuros de la IA).
 
+## Qué incluye el kit
+
+Este kit te ayuda a preparar la casa y la escuela para un escenario probable de 2040, sin miedo, con hojas sencillas para conversar, planear y construir junto con el niño. Para eso, recibes lo siguiente:
+
+**Las hojas de las tres rutas**
+
+- **[Plan Familiar 2040 (en portugués)](kit/pais/01-plano-da-familia-2040.md)**: reúne en una hoja quiénes viven en la casa, los tres movimientos de la familia y las habilidades para practicar en el semestre.
+- **[Revisión cada 18 meses (en portugués)](kit/pais/02-revisao-18-meses.md)**: le pregunta a cada adulto qué cambió en su trabajo, qué aprender ahora y qué dejar de hacer.
+- **[Acuerdos sobre lo que hacemos las personas (en portugués)](kit/pais/03-combinados-do-humano.md)**: trae acuerdos para que la familia los firme, como cenar sin pantallas, leer libros de papel y cuidarse al usar la IA.
+- **[La conversación sobre 2040 (en portugués)](kit/pais/04-conversa-com-o-filho.md)**: guía una conversación de 15 minutos con tu hijo, con preguntas por edad y frases que ayudan.
+- **[Proyecto de 6 Semanas (en portugués)](kit/professores/01-projeto-de-6-semanas.md)**: organiza a la clase para resolver un problema real, con una entrega por semana y reglas para usar la IA.
+- **[Portafolio y guía de evaluación del docente](kit/professores)**: trae dos hojas en portugués: cómo guardar lo que hizo el alumno, junto al examen, y puntajes de 1 a 4 para seis habilidades.
+- **[IA en el aula: el acuerdo de la clase (en portugués)](kit/professores/04-ia-na-sala.md)**: muestra lo que la IA puede y no puede hacer por la clase, con cinco reglas para leer juntos y firmar.
+- **[Misiones por edad (en portugués)](kit/criancas/01-missoes-por-idade.md)**: sugiere 12 misiones de los 4 a los 15 años, para que el niño las haga con una persona adulta y guarde el resultado.
+- **[Mi portafolio y tarjetas de superpoderes](kit/criancas)**: trae dos hojas en portugués: una registra lo que el niño construyó y la otra tiene seis tarjetas de desafíos para recortar.
+
+**Qué viene incluido**
+
+- **[Hojas listas para imprimir](kit/imprimir/index.html)**: junta las 11 hojas, en portugués, en una sola página que se abre en el navegador y ya sale acomodada para papel A4.
+- **[Mensaje listo para tu IA](README.es.md)**: le pide a la IA que indique con qué hojas empezar, un plan para la semana y una misión para cada hijo, según su edad.
+- **[Lista de fuentes (en portugués)](FONTES.md)**: muestra de dónde viene cada número usado en el kit, cómo se leyó cada fuente y qué no afirma el kit.
+
 ---
 
 ## El proceso, de principio a fin

@@ -58,6 +58,28 @@ If you’re ready to print, open [the printable sheets](https://inematds.github.
 [IAcao](https://github.com/inematds/IAcao) (educational RPG for 21st-century skills) ·
 [cinco-futuros](https://github.com/inematds/cinco-futuros) (an agenda for five possible AI futures).
 
+## What’s in the kit
+
+This kit helps you get your home and school ready for one likely version of 2040, without fear, using simple worksheets for talking, planning, and building alongside your child. Here’s what you get:
+
+**The worksheets for the three tracks**
+
+- **[2040 Family Plan (in Portuguese)](kit/pais/01-plano-da-familia-2040.md)**: puts on one sheet who lives in your home, the family's three moves, and the skills to practice this semester.
+- **[18-Month Review (in Portuguese)](kit/pais/02-revisao-18-meses.md)**: asks each adult what's changed at work, what to learn next, and what to let go of.
+- **[Human Agreements (in Portuguese)](kit/pais/03-combinados-do-humano.md)**: offers agreements for the family to sign, like screen-free dinners, paper books, and ground rules for AI.
+- **[Talking About 2040 (in Portuguese)](kit/pais/04-conversa-com-o-filho.md)**: guides a 15-minute conversation with your child, with questions by age and phrases that help.
+- **[6-Week Project (in Portuguese)](kit/professores/01-projeto-de-6-semanas.md)**: organizes the class to solve a real problem, with one deliverable per week and rules for using AI.
+- **[Teacher Portfolio and Scoring Guide](kit/professores)**: includes two worksheets in Portuguese: how to keep what the student made, alongside the test, and scores from 1 to 4 for six skills.
+- **[AI in the Classroom: The Class Agreement (in Portuguese)](kit/professores/04-ia-na-sala.md)**: shows what AI can and can't do for the class, with five rules to read together and sign.
+- **[Missions by Age (in Portuguese)](kit/criancas/01-missoes-por-idade.md)**: suggests 12 missions for ages 4 to 15, for kids to do with an adult and keep the result.
+- **[My Portfolio and Superpower Cards](kit/criancas)**: includes two worksheets in Portuguese: one records what your child built, and the other has six challenge cards to cut out.
+
+**What comes with it**
+
+- **[Printable Worksheets](kit/imprimir/index.html)**: gathers all 11 worksheets, in Portuguese, on a single page that opens in your browser and prints neatly on A4 paper.
+- **[Ready-Made Prompt for Your AI](README.en.md)**: asks the AI to suggest which worksheets to start with, a plan for the week, and one mission per child, based on age.
+- **[Source List (in Portuguese)](FONTES.md)**: shows where each number in the kit comes from, how each source was read, and what the kit doesn't claim.
+
 ---
 
 ## The process from start to finish
