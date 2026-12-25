@@ -58,6 +58,13 @@ Si solo quieres imprimir, abre [las hojas para imprimir](https://inematds.github
 [IAcao](https://github.com/inematds/IAcao) (juego de rol educativo sobre competencias del siglo XXI) ·
 [cinco-futuros](https://github.com/inematds/cinco-futuros) (agenda para los 5 futuros de la IA).
 
+## Cuánto cuesta
+
+La guía y las 11 hojas son gratis, y puedes hacerlo todo en papel, sin IA. Solo gastas en papel, impresión y el material sencillo de las misiones. Si quieres usar la IA, funciona con tu cuenta, gratuita o de pago. El kit no cobra por uso.
+
+- **🧠 IA:** Es opcional. Lee el kit, arma el plan de la semana y ayuda en algunas misiones y en el proyecto de la escuela. Gasta el límite de tu cuenta, gratuita o de pago.
+- **⚙️ Programa, sin IA:** Las 11 hojas se abren en el navegador y están listas para imprimir en A4. Eso no gasta IA. Solo pagas el papel y la tinta.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a preparar la casa y la escuela para un escenario probable de 2040, sin miedo, con hojas sencillas para conversar, planear y construir junto con el niño. Para eso, recibes lo siguiente:

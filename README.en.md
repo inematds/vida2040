@@ -58,6 +58,13 @@ If you’re ready to print, open [the printable sheets](https://inematds.github.
 [IAcao](https://github.com/inematds/IAcao) (educational RPG for 21st-century skills) ·
 [cinco-futuros](https://github.com/inematds/cinco-futuros) (an agenda for five possible AI futures).
 
+## How much it costs
+
+The guide and the 11 worksheets are free, and you can do everything on paper, without AI. You only pay for paper, printing, and the simple supplies for the missions. If you choose to use AI, it runs on your own account, free or paid. The kit doesn't charge for use.
+
+- **🧠 AI:** It's optional. It reads the kit, builds the plan for the week, and helps with some missions and the school project. It uses your account's limit, free or paid.
+- **⚙️ Software, no AI:** The 11 worksheets open in your browser and are ready to print on A4 paper. This doesn't use any AI. You only pay for paper and ink.
+
 ## What’s in the kit
 
 This kit helps you get your home and school ready for one likely version of 2040, without fear, using simple worksheets for talking, planning, and building alongside your child. Here’s what you get:

@@ -58,6 +58,13 @@ Para só imprimir, abra [as folhas para imprimir](https://inematds.github.io/vid
 [IAcao](https://github.com/inematds/IAcao) (RPG educacional de competências do século XXI) ·
 [cinco-futuros](https://github.com/inematds/cinco-futuros) (agenda para os 5 futuros da IA).
 
+## Quanto custa
+
+O guia e as 11 folhas são gratuitos, e dá para fazer tudo no papel, sem IA. Você só gasta com papel, impressão e o material simples das missões. Se quiser usar IA, ela roda na sua conta, gratuita ou paga. O kit não cobra por uso.
+
+- **🧠 IA:** É opcional. Lê o kit, monta o plano da semana e ajuda em algumas missões e no projeto da escola. Gasta o limite da sua conta, gratuita ou paga.
+- **⚙️ Programa, sem IA:** As 11 folhas abrem no navegador e saem prontas para imprimir em A4. Isso não gasta IA. Você paga só o papel e a tinta.
+
 ## O que vem no kit
 
 Este kit serve para preparar a casa e a escola para um cenário provável de 2040, sem medo, com folhas simples para conversar, planejar e construir junto com a criança. Para isso, você recebe:
